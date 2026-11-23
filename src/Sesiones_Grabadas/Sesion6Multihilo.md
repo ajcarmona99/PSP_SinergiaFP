@@ -13,3 +13,15 @@ pero los piden en orden contrario?
 
 Archivo 3 -> CarreraRelevos -> ¿cómo hacemos que un quipo entero termine una fase
 antes de empezar la siguiente?
+
+## Recapitulación
+
+Hoy hemos protegido un dato, evitando una espera circular y coordinando un cambio de fase.
+
+Siempre para elegir una herramienta, preguntaros qué regla necesita cumplir el programa.
+
+# Ejercicio para casa
+
+Quiero un programa parecido a CarreraRelevo pero esta con cuatro corredores y tres tramos. Debe funcionar
+en modo norma, y si el programa se ejecuta con el argumento retirada, el corredor 3 debe retirarse antes
+del ercer tramo.
