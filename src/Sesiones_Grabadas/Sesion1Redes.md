@@ -50,3 +50,22 @@ El protocolo que vamos a utilizar en esta sesion es el siguiente:
 
 No. TCP transporta un fluja de bytes. Por eso necesitamos un delimitador, que hoy será el final de línea.
 
+# Ejercicio para casa
+
+El cliente enviará una única petición con este formato:
+
+SALUDO nombre
+
+El servidor responderá:
+
+HOLA nombre
+
+1) Trabajar con una conexión TCP local en el puerto 5000.
+2) Enviar y recibir texto en UTF-8.
+3) El cliente enviará una línea y esperará una respuesta.
+4) El nombre puede contener espacio.
+5) El servidor debe eliminar los espacios de los extremos del nombre.
+6) Una petición sin nombre devolverá ERROR NOMBRE.
+7) Una operación distinta de SALUDO devolverá ERROR OPERACION.
+8) Utilizar tiempo de espera conexión.
+
