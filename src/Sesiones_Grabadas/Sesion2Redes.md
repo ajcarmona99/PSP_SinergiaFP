@@ -32,3 +32,18 @@ Otra peticion -> ERROR.
 2) Leer mensajes completos y limitar su tamaño.
 3) Cliente y servidor completos.
 
+# Ejercicio para casa
+
+Se haga un servidor completo que tenga este funcionamiento:
+
+*  UTF-8
+* Mensajes terminados en LF o CRLF.
+* Máximo de 1024 unidades de longitud por línea.
+* Varias peticiones por conexión.
+* Hasta tres conexiones atendidas secuencialmente.
+* FIN responde adios y termina la sesión.
+
+MAYUS Hola mundo -> OK HOLA MUNDO
+MINUS HOLA mundo -> OK gola mundo
+PALABRAS uno dos tres -> OK 3
+FIN -> ADIOS
