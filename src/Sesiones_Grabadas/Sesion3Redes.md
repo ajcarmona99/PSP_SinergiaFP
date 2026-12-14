@@ -42,3 +42,15 @@ Evita siempore el UDP como "el más rápido".
 * DatagramSocket -> Es el extremo desde el que enviamos y recibimos datagramas.
 * DatagramPacket -> Representa el datagrama: contiene un array de bytes y, según la operación, información sobre el destino
 y el remitente.
+
+# Ejercicio para casa
+
+Partiendo de lo visto en clasem crease un cliente que debe consultar la temperatura de uan ciudad.
+
+Formato del datagrama:
+
+identificador|ciudad
+
+El servidor respondera con el mismo identificador: 
+
+identificador|OK temperatura
