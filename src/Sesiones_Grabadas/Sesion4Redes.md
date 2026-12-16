@@ -35,3 +35,7 @@ servidor.
 Podría tener otra etiqueta(por ejemplo, c), atributos que no esperamos o números fuera de los límites.
 
 Texto recibido - ¿Es XML bien formado? - ¿Tiene la estrucuta esperada? - ¿Cumple las reglas? - Procesar la peticion
+
+# Ejercicio para casa
+
+Quiero que se amplie que el sevicio para admimtir SUMA RESTA MULTIPLICA.
